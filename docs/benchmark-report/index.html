@@ -599,8 +599,8 @@ table.bars .bar {
   <main class="main">
     <header class="page">
       <h1>NER backend benchmark</h1>
-      <p class="sub">Config <code>benchmark\config\compare_backends.yaml</code></p>
-      <p class="sub">Output <code>benchmark\results\run-20260606T131135Z</code></p>
+      <p class="sub">Config <code>benchmark/config/compare_backends.yaml</code></p>
+      <p class="sub">Output <code>benchmark/results/latest</code></p>
 
     </header>
 
@@ -627,7 +627,7 @@ table.bars .bar {
     <section class="dataset-section" id="global">
       <h2>Global — all datasets</h2>
       <p class="section-sub">Aggregated Document/Strict F1 and latency across
-      <strong>760</strong> gold examples (2 datasets).</p>
+      <strong>110</strong> gold examples (2 datasets).</p>
       <section class="block">
         <h3>Leaderboard</h3>
         <p class="notice">Ranked by Document-level string overlap F1. Green row = best overall.</p>
@@ -645,7 +645,7 @@ table.bars .bar {
             <th title="Wall-clock ms per example (inference; load time reported separately in metrics.json)">Latency</th>
           </tr>
         </thead>
-        <tbody><tr class='rank-1'><td>1</td><td><code>llm-gpt-oss</code></td><td>llm</td><td><code>openai/gpt-oss-120b:free</code></td><td>80.7%</td><td>80.6%</td><td>7100.93 ms</td></tr><tr class=''><td>2</td><td><code>nuner-zero</code></td><td>nuner</td><td><code>numind/NuNER_Zero</code></td><td>74.3%</td><td>72.4%</td><td>1768.16 ms</td></tr><tr class=''><td>3</td><td><code>bert-conll</code></td><td>transformers</td><td><code>dslim/bert-base-NER</code></td><td>72.5%</td><td>72.5%</td><td>79.60 ms</td></tr><tr class=''><td>4</td><td><code>gliner-medium</code></td><td>gliner</td><td><code>urchade/gliner_medium-v2.1</code></td><td>67.3%</td><td>65.9%</td><td>212.40 ms</td></tr><tr class=''><td>5</td><td><code>gliner-bi-large</code></td><td>gliner</td><td><code>knowledgator/gliner-bi-large-v2.0</code></td><td>57.1%</td><td>55.2%</td><td>391.60 ms</td></tr><tr class=''><td>6</td><td><code>llm-mock</code></td><td>llm</td><td><code>mock/ner</code></td><td>31.0%</td><td>31.0%</td><td>0.21 ms</td></tr><tr class=''><td>7</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>22.7%</td><td>21.8%</td><td>0.19 ms</td></tr></tbody>
+        <tbody><tr class='rank-1'><td>1</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>22.7%</td><td>21.8%</td><td>0.24 ms</td></tr></tbody>
       </table>
 
       </section>
@@ -663,13 +663,13 @@ table.bars .bar {
                aria-label="Radar chart for Global (all datasets)">
             <polygon points="210.00,172.50 242.48,228.75 177.52,228.75" class="radar-grid" /><polygon points="210.00,135.00 274.95,247.50 145.05,247.50" class="radar-grid" /><polygon points="210.00,97.50 307.43,266.25 112.57,266.25" class="radar-grid" /><polygon points="210.00,60.00 339.90,285.00 80.10,285.00" class="radar-grid" />
             <line x1="210.00" y1="210.00" x2="210.00" y2="60.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="339.90" y2="285.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="80.10" y2="285.00" class="radar-spoke" />
-            <polygon points="210.00,101.29 304.15,264.35 90.44,279.03" class="radar-model" fill="#c2410c" stroke="#c2410c" /><polygon points="210.00,109.10 295.58,259.41 107.69,269.07" class="radar-model" fill="#047857" stroke="#047857" /><polygon points="210.00,124.34 281.68,251.39 130.97,255.63" class="radar-model" fill="#7c3aed" stroke="#7c3aed" /><polygon points="210.00,163.55 250.23,233.22 80.12,284.98" class="radar-model" fill="#0e7490" stroke="#0e7490" /><polygon points="210.00,88.93 314.64,270.41 210.00,210.00" class="radar-model" fill="#be123c" stroke="#be123c" /><polygon points="210.00,98.52 304.04,264.29 210.00,210.00" class="radar-model" fill="#b45309" stroke="#b45309" /><polygon points="210.00,176.01 238.36,226.38 80.12,284.99" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
+            <polygon points="210.00,176.01 238.36,226.38 80.13,284.98" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
             <text x="210.00" y="32.00" text-anchor="middle" dominant-baseline="middle" class="radar-axis-label">Doc F1</text><text x="364.15" y="299.00" text-anchor="start" dominant-baseline="middle" class="radar-axis-label">Strict F1</text><text x="55.85" y="299.00" text-anchor="end" dominant-baseline="middle" class="radar-axis-label">Speed</text>
           </svg>
         </figure>
         <div class="radar-side">
           <h3 class="radar-subhead">Legend (by area)</h3>
-          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#c2410c"></span><code>bert-conll</code> — area <strong>0.805</strong></li><li><span class="radar-swatch" style="background:#047857"></span><code>gliner-medium</code> — area <strong>0.646</strong></li><li><span class="radar-swatch" style="background:#7c3aed"></span><code>gliner-bi-large</code> — area <strong>0.432</strong></li><li><span class="radar-swatch" style="background:#0e7490"></span><code>llm-mock</code> — area <strong>0.310</strong></li><li><span class="radar-swatch" style="background:#be123c"></span><code>llm-gpt-oss</code> — area <strong>0.282</strong></li><li><span class="radar-swatch" style="background:#b45309"></span><code>nuner-zero</code> — area <strong>0.233</strong></li><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.214</strong></li></ol>
+          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.214</strong></li></ol>
           <h3 class="radar-subhead">Axes</h3>
           <ul class="radar-axes-list"><li>Doc F1</li><li>Strict F1</li><li>Speed</li></ul>
         </div>
@@ -683,222 +683,6 @@ table.bars .bar {
       Diagonal (green) = correct label at a paired span. Column <code>∅ missed</code>
       = gold entity with no paired prediction. Row <code>∅ spurious</code>
       = prediction with no paired gold span.</p>
-
-    <div class="confusion-run">
-      <h4><code>llm-gpt-oss</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 723</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.091);">4</td><td class="cell-zero">·</td><td class="cell-hit">29</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">22</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">127</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">2</td><td class="cell-spurious">1</td><td class="cell-spurious">27</td><td class="cell-spurious">25</td><td class="cell-spurious">8</td><td class="cell-spurious">9</td><td class="cell-spurious">6</td><td class="cell-spurious">63</td><td class="cell-spurious">37</td><td class="cell-zero">·</td><td class="cell-spurious">4</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 732</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-zero">·</td><td class="cell-hit">8</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-zero">·</td><td class="cell-hit">28</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">25</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">126</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">121</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">4</td><td class="cell-spurious">1</td><td class="cell-spurious">27</td><td class="cell-spurious">25</td><td class="cell-spurious">9</td><td class="cell-spurious">11</td><td class="cell-spurious">7</td><td class="cell-spurious">64</td><td class="cell-spurious">38</td><td class="cell-spurious">1</td><td class="cell-spurious">4</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>bert-conll</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 565</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">location</th><th class="col-head" scope="col">miscellaneous</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">85</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">127</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">26</td><td class="cell-spurious">15</td><td class="cell-spurious">21</td><td class="cell-spurious">3</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 593</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">location</th><th class="col-head" scope="col">miscellaneous</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">85</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">109</td><td class="cell-zero">·</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">112</td><td class="cell-miss">10</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">26</td><td class="cell-spurious">15</td><td class="cell-spurious">39</td><td class="cell-spurious">13</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>nuner-zero</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 774</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">82</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">5</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">126</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">7</td><td class="cell-spurious">17</td><td class="cell-spurious">36</td><td class="cell-spurious">37</td><td class="cell-spurious">5</td><td class="cell-spurious">34</td><td class="cell-spurious">28</td><td class="cell-spurious">5</td><td class="cell-spurious">63</td><td class="cell-zero">·</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 792</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">82</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">51</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">114</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">14</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">121</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">7</td><td class="cell-spurious">18</td><td class="cell-spurious">36</td><td class="cell-spurious">37</td><td class="cell-spurious">6</td><td class="cell-spurious">34</td><td class="cell-spurious">30</td><td class="cell-spurious">6</td><td class="cell-spurious">75</td><td class="cell-spurious">1</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-medium</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 885</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.085);">2</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">53</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">127</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">118</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">10</td><td class="cell-spurious">18</td><td class="cell-spurious">35</td><td class="cell-spurious">39</td><td class="cell-spurious">3</td><td class="cell-spurious">39</td><td class="cell-spurious">23</td><td class="cell-spurious">17</td><td class="cell-spurious">142</td><td class="cell-spurious">13</td><td class="cell-spurious">5</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 904</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.084);">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">54</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">112</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">16</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">117</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">10</td><td class="cell-spurious">19</td><td class="cell-spurious">35</td><td class="cell-spurious">39</td><td class="cell-spurious">4</td><td class="cell-spurious">39</td><td class="cell-spurious">23</td><td class="cell-spurious">18</td><td class="cell-spurious">157</td><td class="cell-spurious">14</td><td class="cell-spurious">5</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-bi-large</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 612</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">7</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.090);">3</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">55</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">30</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">23</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">93</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.087);">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">55</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">42</td><td class="cell-zero">·</td><td class="cell-miss">86</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-hit">103</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">5</td><td class="cell-spurious">10</td><td class="cell-spurious">1</td><td class="cell-spurious">6</td><td class="cell-spurious">2</td><td class="cell-spurious">9</td><td class="cell-spurious">20</td><td class="cell-spurious">18</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 617</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">7</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.090);">3</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">55</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">30</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">23</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">93</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">55</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">42</td><td class="cell-zero">·</td><td class="cell-miss">86</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-hit">103</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">5</td><td class="cell-spurious">11</td><td class="cell-spurious">1</td><td class="cell-spurious">6</td><td class="cell-spurious">3</td><td class="cell-spurious">9</td><td class="cell-spurious">23</td><td class="cell-spurious">18</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>llm-mock</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 702</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">9</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">8</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.189);">41</td><td class="cell-zero">·</td><td class="cell-miss">44</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.165);">32</td><td class="cell-miss">84</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-miss">10</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">53</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.252);">65</td><td class="cell-miss">63</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-hit">120</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">132</td><td class="cell-spurious">29</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 739</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">9</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">8</td></tr><tr><th class="row-head" scope="row">date</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.166);">37</td><td class="cell-zero">·</td><td class="cell-miss">48</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.147);">29</td><td class="cell-miss">87</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">11</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">38</td><td class="cell-zero">·</td><td class="cell-miss">17</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.201);">52</td><td class="cell-miss">76</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-hit">119</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">151</td><td class="cell-spurious">47</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
 
     <div class="confusion-run">
       <h4><code>pattern</code></h4>
@@ -961,7 +745,7 @@ table.bars .bar {
             <th title="Wall-clock ms per example (inference; load time reported separately in metrics.json)">Latency</th>
           </tr>
         </thead>
-        <tbody><tr class='rank-1'><td>1</td><td><code>llm-gpt-oss</code></td><td>llm</td><td><code>openai/gpt-oss-120b:free</code></td><td>47.2%</td><td>45.3%</td><td>9052.61 ms</td></tr><tr class=''><td>2</td><td><code>gliner-bi-large</code></td><td>gliner</td><td><code>knowledgator/gliner-bi-large-v2.0</code></td><td>39.1%</td><td>27.5%</td><td>664.38 ms</td></tr><tr class=''><td>3</td><td><code>gliner-medium</code></td><td>gliner</td><td><code>urchade/gliner_medium-v2.1</code></td><td>36.2%</td><td>27.1%</td><td>364.31 ms</td></tr><tr class=''><td>4</td><td><code>nuner-zero</code></td><td>nuner</td><td><code>numind/NuNER_Zero</code></td><td>32.7%</td><td>22.6%</td><td>840.31 ms</td></tr><tr class=''><td>5</td><td><code>llm-mock</code></td><td>llm</td><td><code>mock/ner</code></td><td>2.9%</td><td>2.9%</td><td>0.21 ms</td></tr><tr class=''><td>6</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>2.2%</td><td>1.7%</td><td>0.72 ms</td></tr></tbody>
+        <tbody><tr class='rank-1'><td>1</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>2.2%</td><td>1.7%</td><td>0.89 ms</td></tr></tbody>
       </table>
 
       </section>
@@ -979,13 +763,13 @@ table.bars .bar {
                aria-label="Radar chart for arxiv_gold">
             <polygon points="210.00,172.50 242.48,228.75 177.52,228.75" class="radar-grid" /><polygon points="210.00,135.00 274.95,247.50 145.05,247.50" class="radar-grid" /><polygon points="210.00,97.50 307.43,266.25 112.57,266.25" class="radar-grid" /><polygon points="210.00,60.00 339.90,285.00 80.10,285.00" class="radar-grid" />
             <line x1="210.00" y1="210.00" x2="210.00" y2="60.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="339.90" y2="285.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="80.10" y2="285.00" class="radar-spoke" />
-            <polygon points="210.00,155.74 245.23,230.34 127.42,257.68" class="radar-model" fill="#047857" stroke="#047857" /><polygon points="210.00,151.38 245.75,230.64 166.40,235.17" class="radar-model" fill="#7c3aed" stroke="#7c3aed" /><polygon points="210.00,139.25 268.82,243.96 210.00,210.00" class="radar-model" fill="#be123c" stroke="#be123c" /><polygon points="210.00,161.02 239.33,226.94 189.26,221.98" class="radar-model" fill="#b45309" stroke="#b45309" /><polygon points="210.00,205.71 213.71,212.14 80.12,284.98" class="radar-model" fill="#0e7490" stroke="#0e7490" /><polygon points="210.00,206.67 212.17,211.25 80.19,284.95" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
+            <polygon points="210.00,206.67 212.17,211.25 80.21,284.93" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
             <text x="210.00" y="32.00" text-anchor="middle" dominant-baseline="middle" class="radar-axis-label">Doc F1</text><text x="364.15" y="299.00" text-anchor="start" dominant-baseline="middle" class="radar-axis-label">Strict F1</text><text x="55.85" y="299.00" text-anchor="end" dominant-baseline="middle" class="radar-axis-label">Speed</text>
           </svg>
         </figure>
         <div class="radar-side">
           <h3 class="radar-subhead">Legend (by area)</h3>
-          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#047857"></span><code>gliner-medium</code> — area <strong>0.217</strong></li><li><span class="radar-swatch" style="background:#7c3aed"></span><code>gliner-bi-large</code> — area <strong>0.143</strong></li><li><span class="radar-swatch" style="background:#be123c"></span><code>llm-gpt-oss</code> — area <strong>0.092</strong></li><li><span class="radar-swatch" style="background:#b45309"></span><code>nuner-zero</code> — area <strong>0.070</strong></li><li><span class="radar-swatch" style="background:#0e7490"></span><code>llm-mock</code> — area <strong>0.025</strong></li><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.017</strong></li></ol>
+          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.017</strong></li></ol>
           <h3 class="radar-subhead">Axes</h3>
           <ul class="radar-axes-list"><li>Doc F1</li><li>Strict F1</li><li>Speed</li></ul>
         </div>
@@ -999,186 +783,6 @@ table.bars .bar {
       Diagonal (green) = correct label at a paired span. Column <code>∅ missed</code>
       = gold entity with no paired prediction. Row <code>∅ spurious</code>
       = prediction with no paired gold span.</p>
-
-    <div class="confusion-run">
-      <h4><code>llm-gpt-oss</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 72</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.158);">2</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.119);">1</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.158);">2</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">2</td><td class="cell-spurious">1</td><td class="cell-spurious">7</td><td class="cell-spurious">6</td><td class="cell-spurious">5</td><td class="cell-spurious">9</td><td class="cell-zero">·</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 77</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.150);">2</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.115);">1</td><td class="cell-zero">·</td><td class="cell-hit">8</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.150);">2</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">4</td><td class="cell-spurious">1</td><td class="cell-spurious">8</td><td class="cell-spurious">6</td><td class="cell-spurious">6</td><td class="cell-spurious">10</td><td class="cell-zero">·</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-bi-large</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 85</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">7</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.133);">3</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.115);">2</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">5</td><td class="cell-spurious">10</td><td class="cell-spurious">2</td><td class="cell-spurious">7</td><td class="cell-spurious">20</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 90</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">7</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.126);">3</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.095);">1</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">5</td><td class="cell-spurious">11</td><td class="cell-spurious">3</td><td class="cell-spurious">7</td><td class="cell-spurious">23</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-medium</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 97</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.112);">2</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">9</td><td class="cell-spurious">10</td><td class="cell-spurious">3</td><td class="cell-spurious">9</td><td class="cell-spurious">22</td><td class="cell-spurious">1</td><td class="cell-spurious">1</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 100</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">7</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.112);">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">6</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">9</td><td class="cell-spurious">11</td><td class="cell-spurious">4</td><td class="cell-spurious">9</td><td class="cell-spurious">22</td><td class="cell-spurious">2</td><td class="cell-spurious">1</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>nuner-zero</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 103</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.092);">1</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.105);">2</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">9</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">7</td><td class="cell-spurious">17</td><td class="cell-spurious">5</td><td class="cell-spurious">5</td><td class="cell-spurious">28</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 107</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.092);">1</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.103);">2</td><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">2</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">7</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">7</td><td class="cell-spurious">18</td><td class="cell-spurious">6</td><td class="cell-spurious">5</td><td class="cell-spurious">30</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>llm-mock</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 66</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">9</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">8</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.095);">1</td><td class="cell-miss">10</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">3</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">24</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 69</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">benchmark</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">9</td></tr><tr><th class="row-head" scope="row">dataset</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">8</td></tr><tr><th class="row-head" scope="row">method</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">6</td></tr><tr><th class="row-head" scope="row">metric</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">model</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">11</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">1</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">26</td><td class="cell-spurious">2</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
 
     <div class="confusion-run">
       <h4><code>pattern</code></h4>
@@ -1241,7 +845,7 @@ table.bars .bar {
             <th title="Wall-clock ms per example (inference; load time reported separately in metrics.json)">Latency</th>
           </tr>
         </thead>
-        <tbody><tr class='rank-1'><td>1</td><td><code>llm-gpt-oss</code></td><td>llm</td><td><code>openai/gpt-oss-120b:free</code></td><td>83.9%</td><td>83.9%</td><td>6905.76 ms</td></tr><tr class=''><td>2</td><td><code>nuner-zero</code></td><td>nuner</td><td><code>numind/NuNER_Zero</code></td><td>78.0%</td><td>77.9%</td><td>1860.95 ms</td></tr><tr class=''><td>3</td><td><code>bert-conll</code></td><td>transformers</td><td><code>dslim/bert-base-NER</code></td><td>72.5%</td><td>72.5%</td><td>79.60 ms</td></tr><tr class=''><td>4</td><td><code>gliner-medium</code></td><td>gliner</td><td><code>urchade/gliner_medium-v2.1</code></td><td>69.6%</td><td>69.6%</td><td>197.21 ms</td></tr><tr class=''><td>5</td><td><code>gliner-bi-large</code></td><td>gliner</td><td><code>knowledgator/gliner-bi-large-v2.0</code></td><td>59.2%</td><td>59.2%</td><td>364.32 ms</td></tr><tr class=''><td>6</td><td><code>llm-mock</code></td><td>llm</td><td><code>mock/ner</code></td><td>33.1%</td><td>33.1%</td><td>0.21 ms</td></tr><tr class=''><td>7</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>24.2%</td><td>23.9%</td><td>0.14 ms</td></tr></tbody>
+        <tbody><tr class='rank-1'><td>1</td><td><code>pattern</code></td><td>pattern</td><td><code>—</code></td><td>24.2%</td><td>23.9%</td><td>0.17 ms</td></tr></tbody>
       </table>
 
       </section>
@@ -1259,13 +863,13 @@ table.bars .bar {
                aria-label="Radar chart for synthetic_news_100">
             <polygon points="210.00,172.50 242.48,228.75 177.52,228.75" class="radar-grid" /><polygon points="210.00,135.00 274.95,247.50 145.05,247.50" class="radar-grid" /><polygon points="210.00,97.50 307.43,266.25 112.57,266.25" class="radar-grid" /><polygon points="210.00,60.00 339.90,285.00 80.10,285.00" class="radar-grid" />
             <line x1="210.00" y1="210.00" x2="210.00" y2="60.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="339.90" y2="285.00" class="radar-spoke" /><line x1="210.00" y1="210.00" x2="80.10" y2="285.00" class="radar-spoke" />
-            <polygon points="210.00,101.29 304.15,264.35 90.44,279.03" class="radar-model" fill="#c2410c" stroke="#c2410c" /><polygon points="210.00,105.54 300.40,262.19 105.71,270.21" class="radar-model" fill="#047857" stroke="#047857" /><polygon points="210.00,121.20 286.90,254.40 127.42,257.68" class="radar-model" fill="#7c3aed" stroke="#7c3aed" /><polygon points="210.00,160.42 252.93,234.79 80.12,284.98" class="radar-model" fill="#0e7490" stroke="#0e7490" /><polygon points="210.00,84.20 318.94,272.90 210.00,210.00" class="radar-model" fill="#be123c" stroke="#be123c" /><polygon points="210.00,93.05 311.19,268.42 210.00,210.00" class="radar-model" fill="#b45309" stroke="#b45309" /><polygon points="210.00,173.67 240.99,227.89 80.11,284.99" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
+            <polygon points="210.00,173.67 240.99,227.89 80.12,284.99" class="radar-model" fill="#1d4ed8" stroke="#1d4ed8" />
             <text x="210.00" y="32.00" text-anchor="middle" dominant-baseline="middle" class="radar-axis-label">Doc F1</text><text x="364.15" y="299.00" text-anchor="start" dominant-baseline="middle" class="radar-axis-label">Strict F1</text><text x="55.85" y="299.00" text-anchor="end" dominant-baseline="middle" class="radar-axis-label">Speed</text>
           </svg>
         </figure>
         <div class="radar-side">
           <h3 class="radar-subhead">Legend (by area)</h3>
-          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#c2410c"></span><code>bert-conll</code> — area <strong>0.805</strong></li><li><span class="radar-swatch" style="background:#047857"></span><code>gliner-medium</code> — area <strong>0.694</strong></li><li><span class="radar-swatch" style="background:#7c3aed"></span><code>gliner-bi-large</code> — area <strong>0.478</strong></li><li><span class="radar-swatch" style="background:#0e7490"></span><code>llm-mock</code> — area <strong>0.333</strong></li><li><span class="radar-swatch" style="background:#be123c"></span><code>llm-gpt-oss</code> — area <strong>0.305</strong></li><li><span class="radar-swatch" style="background:#b45309"></span><code>nuner-zero</code> — area <strong>0.263</strong></li><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.233</strong></li></ol>
+          <ol class="radar-legend"><li><span class="radar-swatch" style="background:#1d4ed8"></span><code>pattern</code> — area <strong>0.233</strong></li></ol>
           <h3 class="radar-subhead">Axes</h3>
           <ul class="radar-axes-list"><li>Doc F1</li><li>Strict F1</li><li>Speed</li></ul>
         </div>
@@ -1279,222 +883,6 @@ table.bars .bar {
       Diagonal (green) = correct label at a paired span. Column <code>∅ missed</code>
       = gold entity with no paired prediction. Row <code>∅ spurious</code>
       = prediction with no paired gold span.</p>
-
-    <div class="confusion-run">
-      <h4><code>llm-gpt-oss</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 651</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.086);">2</td><td class="cell-zero">·</td><td class="cell-hit">26</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">22</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">126</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">27</td><td class="cell-spurious">25</td><td class="cell-spurious">1</td><td class="cell-spurious">3</td><td class="cell-spurious">1</td><td class="cell-spurious">54</td><td class="cell-spurious">37</td><td class="cell-zero">·</td><td class="cell-spurious">3</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 655</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">method</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">26</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">24</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">125</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">121</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">27</td><td class="cell-spurious">25</td><td class="cell-spurious">1</td><td class="cell-spurious">5</td><td class="cell-spurious">1</td><td class="cell-spurious">54</td><td class="cell-spurious">38</td><td class="cell-spurious">1</td><td class="cell-spurious">3</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>nuner-zero</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 671</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">82</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">5</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">45</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">126</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">36</td><td class="cell-spurious">37</td><td class="cell-spurious">29</td><td class="cell-spurious">5</td><td class="cell-spurious">63</td><td class="cell-zero">·</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 685</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">82</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">4</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">46</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">114</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">13</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">121</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">36</td><td class="cell-spurious">37</td><td class="cell-spurious">29</td><td class="cell-spurious">6</td><td class="cell-spurious">75</td><td class="cell-spurious">1</td><td class="cell-spurious">1</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>bert-conll</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 565</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">location</th><th class="col-head" scope="col">miscellaneous</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">85</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">127</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">122</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">26</td><td class="cell-spurious">15</td><td class="cell-spurious">21</td><td class="cell-spurious">3</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 593</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">location</th><th class="col-head" scope="col">miscellaneous</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">85</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">109</td><td class="cell-zero">·</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">112</td><td class="cell-miss">10</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">26</td><td class="cell-spurious">15</td><td class="cell-spurious">39</td><td class="cell-spurious">13</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-medium</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 788</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">126</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">1</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">118</td><td class="cell-zero">·</td><td class="cell-miss">4</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">1</td><td class="cell-spurious">8</td><td class="cell-spurious">35</td><td class="cell-spurious">39</td><td class="cell-spurious">30</td><td class="cell-spurious">1</td><td class="cell-spurious">16</td><td class="cell-spurious">141</td><td class="cell-spurious">13</td><td class="cell-spurious">4</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 804</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">benchmark</th><th class="col-head" scope="col">dataset</th><th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">model</th><th class="col-head" scope="col">number</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">product</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">85</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">116</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">111</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">16</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">117</td><td class="cell-zero">·</td><td class="cell-miss">5</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">1</td><td class="cell-spurious">8</td><td class="cell-spurious">35</td><td class="cell-spurious">39</td><td class="cell-spurious">30</td><td class="cell-spurious">1</td><td class="cell-spurious">16</td><td class="cell-spurious">156</td><td class="cell-spurious">14</td><td class="cell-spurious">4</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>gliner-bi-large</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 527</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">55</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">30</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">23</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">93</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">41</td><td class="cell-zero">·</td><td class="cell-miss">86</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-hit">103</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">1</td><td class="cell-spurious">6</td><td class="cell-spurious">2</td><td class="cell-spurious">18</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 527</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">date</th><th class="col-head" scope="col">location</th><th class="col-head" scope="col">metric</th><th class="col-head" scope="col">organization</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-hit">55</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">30</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-hit">23</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">93</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-miss">50</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-hit">41</td><td class="cell-zero">·</td><td class="cell-miss">86</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.083);">1</td><td class="cell-hit">103</td><td class="cell-miss">18</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">1</td><td class="cell-spurious">6</td><td class="cell-spurious">2</td><td class="cell-spurious">18</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
-
-    <div class="confusion-run">
-      <h4><code>llm-mock</code></h4>
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Relaxed span pairing (IoU ≥ 0.5); labels may differ · total paired counts: 636</p>
-      <table class="confusion-matrix" aria-label="Relaxed span pairing (IoU ≥ 0.5); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.200);">41</td><td class="cell-zero">·</td><td class="cell-miss">44</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.173);">32</td><td class="cell-miss">84</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">50</td><td class="cell-zero">·</td><td class="cell-zero">·</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.270);">65</td><td class="cell-miss">62</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-hit">120</td><td class="cell-miss">2</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">108</td><td class="cell-spurious">28</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="confusion-wrap">
-      <p class="confusion-note">Strict span pairing (exact start/end); labels may differ · total paired counts: 670</p>
-      <table class="confusion-matrix" aria-label="Strict span pairing (exact start/end); labels may differ">
-        <thead>
-          <tr>
-            <th class="corner" scope="col">Gold ↓ / Pred →</th>
-            <th class="col-head" scope="col">number</th><th class="col-head" scope="col">person</th><th class="col-head" scope="col">∅ missed</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th class="row-head" scope="row">date</th><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.184);">37</td><td class="cell-zero">·</td><td class="cell-miss">48</td></tr><tr><th class="row-head" scope="row">location</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.161);">29</td><td class="cell-miss">87</td></tr><tr><th class="row-head" scope="row">number</th><td class="cell-hit">37</td><td class="cell-zero">·</td><td class="cell-miss">13</td></tr><tr><th class="row-head" scope="row">organization</th><td class="cell-zero">·</td><td class="cell-off" style="background-color: rgba(29, 78, 216, 0.226);">52</td><td class="cell-miss">75</td></tr><tr><th class="row-head" scope="row">person</th><td class="cell-zero">·</td><td class="cell-hit">119</td><td class="cell-miss">3</td></tr><tr><th class="row-head" scope="row">∅ spurious</th><td class="cell-spurious">125</td><td class="cell-spurious">45</td><td class="cell-zero">·</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    </div>
 
     <div class="confusion-run">
       <h4><code>pattern</code></h4>
@@ -1545,18 +933,18 @@ table.bars .bar {
           (<code>detect_entities</code>), and scored against annotated spans after label normalization.
           This report compares <strong>backend implementations</strong> on fixed gold data — not end-to-end
           application quality or downstream retrieval.</p>
-
+          <p class="method-caveat">This run included only <code>pattern</code> (<code>--pattern-only</code> or filtered runs). ML scores are absent.</p>
 
           <h3>This run</h3>
           <dl>
             <dt>Config</dt>
-            <dd><code>benchmark\config\compare_backends.yaml</code></dd>
+            <dd><code>benchmark/config/compare_backends.yaml</code></dd>
             <dt>Output</dt>
-            <dd><code>benchmark\results\run-20260606T131135Z</code></dd>
+            <dd><code>benchmark/results/latest</code></dd>
             <dt>Repeats per cell</dt>
             <dd>1</dd>
             <dt>Completed cells</dt>
-            <dd>13 successful backend×dataset runs of 13 attempted.</dd>
+            <dd>2 successful backend×dataset runs of 2 attempted.</dd>
             <dt>Label map</dt>
             <dd><code>unified</code> (see <code>benchmark/config/label_maps.yaml</code>)</dd>
             <dt>Datasets in config</dt>
@@ -1690,6 +1078,7 @@ table.bars .bar {
         </div>
         </div>
     </div>
+
   </main>
   <footer class="site-footer">
   <div class="wrap">
